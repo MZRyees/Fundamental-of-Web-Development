@@ -1,18 +1,21 @@
-function ToDoItem_1(){
-  return(
-    <div class="container text-center">
-   <div class="row">
-    <div class="col-6">
-      Buy Milk
+function ToDoItem_1() {
+  let toDoName = 'Buy Milk';
+  let toDoDate = '08/12/2026';
+  return (
+    <div className="container text-center">
+      <div className="row">
+        <div className="col-6">
+          <h4>{toDoName}</h4>
+        </div>
+        <div className="col-4">
+          <p>{toDoDate}</p>
+        </div>
+        <div className="col-2">
+          <button type="button" className="btn btn-danger">Delete</button>
+        </div>
+      </div>
     </div>
-    <div class="col-4">
-      08/12/2026
-    </div>
-    <div class="col-2">
-      <button type="button" class="btn btn-danger">Delete</button>
-    </div>
-  </div>
-  </div>
   )
 }
-export default ToDoItem_1;
+
+export default ToDoItem_1;  
